@@ -9,6 +9,9 @@ If you do not want to use this cron service, remove the block from the config.
 ## Redis
 It is very much recommended to use Redis, but if you do not want to use it, remove it from the config.
 
+## Visibility
+If you use Nextcloud behind a Reverse Proxy, use `127.0.0.1:8081:8081` for the nextcloud app port.
+
 ```text
 version: '3.3'
 
