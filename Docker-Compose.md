@@ -1,0 +1,1 @@
+Before you start the Server, you need to change a some small things in the docker-compose.yml.
