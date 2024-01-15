@@ -30,4 +30,4 @@ If you want to set your default phone region you add one entry to the nextcloud 
 ```text
 'default_phone_region' => 'DE',
 ```
-In this example DE for Germany.
+In this example DE for Germany. [List of Country Codes](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2#Officially_assigned_code_elements)
