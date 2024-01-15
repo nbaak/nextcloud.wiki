@@ -23,3 +23,11 @@ To get the interal IP of the docker container use this command:
 ```bash
 docker container inspect nextcloud_app | grep -i IPAddress
 ```
+
+## Default Phone Region
+If you want to set your default phone region you add one entry to the nextcloud config.php
+
+```text
+'default_phone_region' => 'DE',
+```
+In this example DE for Germany.
