@@ -18,6 +18,8 @@ We need to add out Domain as trusted domain, we need to set https as default sch
   'overwriteprotocol' => 'https',
 
 ```
+_You can probably set **nextcloud** as trusted proxy_
+
 
 To get the interal IP of the docker container use this command:
 ```bash
