@@ -1,3 +1,8 @@
+# Raspberry Pi
+With the new MariaDB images, you do not need to use a custom Database Image. MariaDB provides a working Image for ARM64!
+
+
+# Old Stuff
 Installation on the RPi is a little different than on the x86. The Database you are using needs to be compatible with your CPU. I recommend using https://hub.docker.com/r/jsurf/rpi-mariadb.
 
 ```bash
