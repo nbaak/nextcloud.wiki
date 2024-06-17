@@ -33,3 +33,9 @@ If you want to set your default phone region you add one entry to the nextcloud 
 'default_phone_region' => 'DE',
 ```
 In this example DE for Germany. [List of Country Codes](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2#Officially_assigned_code_elements)
+
+## Maintenance Window
+Nextcloud requires a maintenance window where it can run a cron with heavier load
+```text
+'maintenance_window_start' => 1,
+```
