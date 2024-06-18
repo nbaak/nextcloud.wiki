@@ -1,0 +1,1 @@
+- self signed certificates: https://knowledgebase.45drives.com/kb/kb450428-nextcloud-self-signed-certificate-with-ngnix-proxy-manager/
