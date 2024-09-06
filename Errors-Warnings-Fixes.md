@@ -18,8 +18,8 @@ It can happen that one of your devices is not configured the right way and you a
 docker-compose exec -u www-data nextcloud php occ security:bruteforce:reset <ip>
 ```
 
-# Error verifying server setup
-Error verifying server setup / Fehler beim Überprüfen der Servereinrichtung
+## Error verifying server setup
+_Error verifying server setup / Fehler beim Überprüfen der Servereinrichtung_
 
 There might not be a problem at all, the issue can be that the server performs an operation which takes longer than the webservers timeout limits. The solution for me on nginx was to edit the nginx.conf.
 
